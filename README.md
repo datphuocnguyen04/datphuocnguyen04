@@ -4,7 +4,7 @@
 
 Computer Science graduate (Cum Laude) from Troy University, building full-stack apps and data pipelines with **TypeScript**, **Python** and **PostgreSQL**. Open to internships and junior roles in software, data and AI engineering.
 
-🌐 **Portfolio:** [datphuocnguyen04.github.io](https://datphuocnguyen04.github.io) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/dat-nguyen-5a83703b8/)
+🌐 **Portfolio:** [datphuocnguyen04.github.io](https://datphuocnguyen04.github.io) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/datnguyenphuoc/)
 
 ## 🚀 Projects
 
